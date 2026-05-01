@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telegram Style Task</title>
+    <link rel="stylesheet" href="48-sabaq.css">
+</head>
+<body>
+
+<div class="main-container">
+    <div class="box" id="box1">
+        <button class="circle-btn" onclick="showInput(1)">Bas</button>
+        <div class="input-area" id="input-area-1">
+            <input type="text" id="input1" placeholder="Jazıw jazıń...">
+            <button class="send-btn" onclick="sendData(1, 'hello')">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+    <div class="box" id="box2">
+        <button class="circle-btn" onclick="showInput(2)">Bas</button>
+        <div class="input-area" id="input-area-2">
+            <input type="text" id="input2" placeholder="Jazıw jazıń...">
+            <button class="send-btn" onclick="sendData(2, 'world')">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+</div>
+<script src="48-sabaq.js"></script>
+</body>
+</html>

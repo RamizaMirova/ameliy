@@ -1,0 +1,93 @@
+
+ body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.main-container {
+    background: white;
+    padding: 40px;
+    border-radius: 30px; /* Múyeshleri iyelgen ramka */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    border: 2px solid #fff;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 300px;
+}
+
+.circle-btn {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: none;
+    background: #0088cc;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s, background 0.3s;
+    box-shadow: 0 4px 15px rgba(0,136,204,0.3);
+}
+
+.circle-btn:hover {
+    transform: scale(1.1);
+    background: #0077b5;
+}
+
+.input-area {
+    display: none; /* Basında kórsetilmeydi */
+    align-items: center;
+    gap: 10px;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+input {
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+    outline: none;
+    width: 200px;
+}
+
+.send-btn {
+    background: #0088cc;
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.send-btn:hover {
+    background: #24a1de;
+}
+
+/* Telegram usılında joq bolıp ketiw animatsiyası */
+.fly-away {
+    animation: flyOut 0.6s forwards ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes flyOut {
+    0% { transform: scale(1); opacity: 1; }
+    100% { transform: translateX(200px) translateY(-100px) scale(0); opacity: 0; }
+}
